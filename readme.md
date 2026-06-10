@@ -54,7 +54,7 @@ USE clg;
 
 CREATE TABLE student (
     name VARCHAR(100),
-    phone_no VARCHAR(15),
+    mobile VARCHAR(15),
     branch VARCHAR(50)
 );
 
