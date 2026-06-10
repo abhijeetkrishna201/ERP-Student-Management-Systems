@@ -1,4 +1,3 @@
----
 
 # 🎓 ERP Student Management System
 
@@ -98,6 +97,5 @@ To access the Admin Dashboard, use the following default credentials (configured
 **Abhijeet Krishna Budhak**
 B.Tech Computer Science and Engineering
 
----
 
 *If you find this project helpful, consider giving it a ⭐ on GitHub!*#
