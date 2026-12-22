@@ -77,8 +77,8 @@ Compile and run the project. The entry point of the application is the `Welcome_
 
 To access the Admin Dashboard, use the following default credentials (configured in `Login.java`):
 
-* **Username:** `abhijeetkrishna201`
-* **Password:** `123`
+* **Username:** `#private`
+* **Password:** `#Private`
 
 *(Note: It is highly recommended to update these credentials or move them to a secure database table for production use.)*
 
